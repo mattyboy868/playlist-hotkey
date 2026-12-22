@@ -1,0 +1,10 @@
+# Created by the first run
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Saved sign-in, in case it's ever copied here
+config.json
+config.tmp
